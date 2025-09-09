@@ -1,0 +1,7 @@
+# Ignore PyQt __pycache__ directories
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+/test_images/*
+/test_images
